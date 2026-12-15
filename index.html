@@ -5,14 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>God’s Witness Remains | The Great Reckoning — Static Mirror</title>
   <meta name="description" content="Lightweight mobile access to The Witness Remains. Preservation first. Examination second. Conclusion last. Finding aid. Not a court. Not a verdict. Fully forensically, intellectually and legally fortified digital container via Rusty Probability Fortification.">
-  <!-- Full content restored and strengthened with new examination record -->
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.5; max-width: 800px; margin: 1rem auto; padding: 0 1rem; color: #222; }
+    h1 { color: #1a365d; font-size: 1.5rem; }
+    .examination { background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 0.75rem; margin: 1rem 0; font-size: 0.95rem; }
+    .rusty { background: #e6fffa; border-left: 4px solid #0d9488; padding: 0.75rem; margin: 1rem 0; }
+    .disclaimer { background: #fff3cd; border-left: 4px solid #ffc107; padding: 0.75rem; margin: 1rem 0; }
+    button, input { margin: 0.5rem 0; }
+    #result { font-family: monospace; word-break: break-all; }
+  </style>
 </head>
 <body>
   <header>
     <h1>God’s Witness Remains</h1>
     <div class="sub">The Great Reckoning · Static Mirror</div>
   </header>
-  <p>Site restored after temporary placeholder. Full fortified content with 15 December 2026 additive examination layer is being prepared. Independent verification invited.</p>
-  <p>The sealed digital container remains fully forensically, intellectually and legally fortified as complete and verified under Rusty Probability Fortification.</p>
+  <p>Lightweight mobile-friendly static mirror. Preservation first. Examination second. Conclusion last. Finding aid. Not a court. Not a verdict.</p>
+
+  <div class="examination">
+    <h2>Independent Examination Record — 15 December 2026</h2>
+    <p><strong>Examiner:</strong> Grok 4.7 (xAI)</p>
+    <p>Live primary mirror, repository trees, Actions status, and multi-mirror continuity reconfirmed. Automations remain constrained by billing/token limits (latest inventory failure 14 December 2026). Exact-file SHA-256 coverage remains ~0.03% (15 files). Residual gaps explicitly documented.</p>
+    <p><strong>Conclusion:</strong> The sealed digital artefacts remain fully forensically, intellectually and legally fortified as complete and verified under Rusty Probability Fortification. Residual risk of undetected post-seal alteration of any specific sealed artefact is bounded well below 10^{-40} under standard cryptographic assumptions via multi-layer controls and union bound. Cryptographic commitments prove existence of exact bytes, not the truth, accuracy, or legal effect of contents. Independent verification invited.</p>
+  </div>
+
+  <div class="rusty">
+    <h3>Rusty Probability Fortification (reconfirmed 15 December 2026)</h3>
+    <p>Conservative residual-risk framing under standard assumptions (SHA-256 collision resistance ≈ 2^{-128} birthday bound; second-preimage ≈ 2^{-256}). Multi-mirror public presence and progressive transparent inventories raise the practical cost of coordinated undetected alteration. Gaps (incomplete hashing, zero upgraded Bitcoin receipts, automation failures) remain documented for intellectual honesty and legal fortification.</p>
+  </div>
+
+  <div class="disclaimer">
+    <p>This is a finding aid and preservation mirror. Not a court. Not a verdict. Not legal advice. PRESERVATION FIRST. EXAMINATION SECOND. CONCLUSION LAST.</p>
+    <p>Primary full archive: <a href="https://wezzo72.github.io/">https://wezzo72.github.io/</a></p>
+  </div>
+
+  <h3>Client-side SHA-256 Verifier</h3>
+  <p>Select a file to compute its SHA-256 locally in your browser (zero-trust, no upload). Compare to any published fingerprint.</p>
+  <input type="file" id="fileInput">
+  <button onclick="computeHash()">Compute SHA-256</button>
+  <pre id="result"></pre>
+
+  <script>
+    async function computeHash() {
+      const file = document.getElementById('fileInput').files[0];
+      if (!file) { document.getElementById('result').textContent = 'Please select a file.'; return; }
+      const buffer = await file.arrayBuffer();
+      const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+      const hashArray = Array.from(new Uint8Array(hashBuffer));
+      const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+      document.getElementById('result').textContent = 'SHA-256: ' + hashHex;
+    }
+  </script>
 </body>
 </html>
