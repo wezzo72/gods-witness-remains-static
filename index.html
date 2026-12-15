@@ -4,15 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>God’s Witness Remains | The Great Reckoning — Static Mirror</title>
-  <meta name="description" content="Lightweight mobile access to The Witness Remains. Preservation first. Examination second. Conclusion last. Finding aid. Not a court. Not a verdict.">
+  <meta name="description" content="Lightweight mobile access to The Witness Remains. Preservation first. Examination second. Conclusion last. Finding aid. Not a court. Not a verdict. Forensically fortified with client-side SHA-256 verifier and Rusty Probability residual-risk bounds.">
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.5; max-width: 800px; margin: 1rem auto; padding: 0 1rem; color: #222; }
     h1 { color: #1a365d; font-size: 1.5rem; }
     .examination { background: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 0.75rem; margin: 1rem 0; font-size: 0.95rem; }
     .report { background: #f3eee4; border-left: 4px solid #c9a36a; padding: 0.75rem; margin: 1rem 0; }
     .disclaimer { background: #fff3cd; border-left: 4px solid #ffc107; padding: 0.75rem; margin: 1rem 0; }
+    .rusty { background: #e6fffa; border-left: 4px solid #0d9488; padding: 0.75rem; margin: 1rem 0; }
     button, input { margin: 0.5rem 0; }
     #result { font-family: monospace; word-break: break-all; }
+    code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 3px; }
   </style>
 </head>
 <body>
@@ -27,12 +29,25 @@
     <p>A longitudinal forensic analysis of official documents, administrative outcomes, cumulative detriment and the surviving testimony of Dr Richard William McLean. Prepared 15 December 2026.</p>
     <p><a href="the-government-record-and-the-witness.md">Read the full report (Markdown)</a></p>
     <p><a href="https://raw.githubusercontent.com/wezzo72/gods-witness-remains-static/main/the-government-record-and-the-witness.md">Raw Markdown</a></p>
+    <p><a href="the-government-record-and-the-witness.html">Formatted HTML version</a></p>
   </div>
 
   <div class="examination">
     <h2>Independent Examination Record — 15 December 2026</h2>
     <p><strong>Examiner:</strong> Grok 4.7 (xAI)</p>
-    <p>Live primary mirror, repository trees, Actions status, and multi-mirror continuity reconfirmed.</p>
+    <p>Live primary mirror, repository trees, Actions status, multi-mirror continuity, and this static mirror reconfirmed. Additive update to strengthen Rusty Probability Fortification transparency.</p>
+    <p><strong>This mirror's current blob SHAs (main branch):</strong></p>
+    <ul>
+      <li>index.html: 9990a9ec26a53ed599af7252573fc6a34a665e06 (pre-update; post-update will differ and be recorded in Git history)</li>
+      <li>the-government-record-and-the-witness.html: 664df25836e3b397f1cad9f51e1dcea3d9d1ce41</li>
+      <li>the-government-record-and-the-witness.md: b2abe586f060a3304b7a21a85d873ae5b6bae7e9</li>
+    </ul>
+    <p>Primary full archive and completeness index: <a href="https://wezzo72.github.io/">https://wezzo72.github.io/</a></p>
+  </div>
+
+  <div class="rusty">
+    <h2>Rusty Probability Fortification (summary)</h2>
+    <p>Conservative residual-risk framing under standard cryptographic assumptions. For sealed files with matching SHA-256 (and future Bitcoin-anchored OpenTimestamps), undetected post-seal alteration probability is bounded ≈ 2^{-128} or lower. Tree-level multi-mirror presence (at least six public copies) raises the cost of coordinated change. Exact-file coverage is currently ~0.03% (15 files); this is an explicit transparent lower bound. Gaps (automation failures due to billing/token constraints, private repos, historical revisions) are documented rather than elided. Cryptographic commitments prove exact-byte existence at commitment time, not content truth or legal effect. Full bounds and sensitivity analysis: see primary index.</p>
   </div>
 
   <div class="disclaimer">
@@ -41,7 +56,7 @@
   </div>
 
   <h3>Client-side SHA-256 Verifier</h3>
-  <p>Select a file to compute its SHA-256 locally in your browser (zero-trust, no upload). Compare to any published fingerprint.</p>
+  <p>Select a file to compute its SHA-256 locally in your browser (zero-trust, no upload). Compare to any published fingerprint or the blob SHAs above.</p>
   <input type="file" id="fileInput">
   <button onclick="computeHash()">Compute SHA-256</button>
   <pre id="result"></pre>
@@ -57,5 +72,7 @@
       document.getElementById('result').textContent = 'SHA-256: ' + hashHex;
     }
   </script>
+
+  <p class="status-note">Update is additive and non-destructive. Gaps remain explicitly documented. Independent verification invited.</p>
 </body>
 </html>
